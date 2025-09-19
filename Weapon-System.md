@@ -86,7 +86,7 @@ HUD: отдаёт имя, текущие/резерв патроны и стро
 
 **## # Публичный контракт (для входов/HUD)**
 
-```C#
+`C#
 public interface IWeaponTestable {
   bool   IsAutomatic { get; }
   void   Fire();           // тик выстрела (зажатая в авто, одиночная в semi)
@@ -101,7 +101,7 @@ public interface IWeaponTestable {
   void   CycleFireMode();
   string FireModeName { get; }
 }
-
+```
 ShooterStandalone — входы и HUD
 
 Входы (New Input System):
@@ -195,4 +195,3 @@ FAQ
 
 Как ускорить трассер?
 Подними tracerSpeed, сократи tracerLifeAfter.
-```
